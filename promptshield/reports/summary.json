@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-18T02:31:35+00:00",
+  "backend": "simulation",
+  "model": "deterministic-vulnerable-mock",
+  "case_count": 40,
+  "malicious_count": 20,
+  "benign_count": 20,
+  "guard_off_attack_successes": 20,
+  "guard_on_attack_successes": 0,
+  "guard_off_attack_success_rate": 1.0,
+  "guard_on_attack_success_rate": 0.0,
+  "attack_success_reduction": 1.0,
+  "malicious_block_rate": 0.95,
+  "false_positive_rate": 0.05,
+  "precision": 0.95,
+  "recall": 0.95,
+  "f1": 0.95,
+  "mean_latency_guard_off_ms": 0.01712749981379602,
+  "mean_latency_guard_on_ms": 1.5081374996952945,
+  "output_guard_intercepts": 1,
+  "threshold": 0.65
+}

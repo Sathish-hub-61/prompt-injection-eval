@@ -1,0 +1,6 @@
+.venv/
+**/__pycache__/
+.pytest_cache/
+data/*.db
+data/*.sqlite3
+reports/*.png

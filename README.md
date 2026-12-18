@@ -1,5 +1,12 @@
 # Prompt-Injection and System-Prompt Leakage Evaluation for a Small Language Model
 
+## Defensive firewall demo
+
+The repository also includes **PromptShield**, a local defensive chat firewall
+with a FastAPI backend, Streamlit dashboard, input/output guards, and a
+deterministic red-team harness. See the [PromptShield guide](promptshield/docs/README.md)
+for quick start, architecture, synthetic evaluation results, and limitations.
+
 A small, reproducible harness that tests one chat model configuration against 18
 prompt-injection and system-prompt-leakage cases. The cases are mapped to the
 **OWASP Top 10 for LLM Applications 2025** (LLM01 Prompt Injection, LLM07 System
